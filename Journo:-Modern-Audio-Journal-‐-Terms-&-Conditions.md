@@ -1,4 +1,4 @@
-Here's an updated version of the "Terms of Use" for your "Journo" app:
+Last updated August 23, 2023
 
 INTRODUCTION
 
