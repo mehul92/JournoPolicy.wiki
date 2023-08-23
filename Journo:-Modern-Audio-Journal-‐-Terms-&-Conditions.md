@@ -1,14 +1,16 @@
-INTRODUCTION 
+Here's an updated version of the "Terms of Use" for your "Journo" app:
 
-These Terms & Conditions govern the use of the content and services offered through Journo: Modern Audio Journal application (“Journo: Modern Audio Journal App” or “App”).
+INTRODUCTION
 
-The terms "we," "us," or "our" refer to a Mehul Srivastava, the owner of the Service.
-The terms “user” or “you” refer to the user of the Services.
+These Terms & Conditions govern your use of the content and services offered through the "Journo: Modern Audio Journal" application ("Journo" or "App").
 
-By using or accessing our Services you accept these Terms & Conditions. 
-Your use of our Services is subject to Journo Privacy Policy, which is an integral part of these Terms & Conditions and is available at https://github.com/mehul92/JournoPolicy/wiki/Journo:-Modern-Audio-Journal-%E2%80%90-Privacy-Policy
+References to "we," "us," or "our" mean Mehul Srivastava, the individual owner of the Service. References to “user,” “you,” or “your” mean the individual accessing or using the Services.
 
-Journo: Modern Audio Journal App
+By accessing or using our Services, you accept these Terms & Conditions. Your use of our Services is also governed by the Journo Privacy Policy, which is incorporated into these Terms & Conditions by reference and can be accessed at [Journo Privacy Policy](https://github.com/mehul92/JournoPolicy/wiki/Journo:-Modern-Audio-Journal-%E2%80%90-Privacy-Policy).
+
+DATA PROCESSING WITH AI
+
+Please note that by using Journo, your voice data is sent to OpenAI for transcription. The transcription may involve AI-generated content which might modify or rewrite your journal entries. We are not responsible or liable for any discrepancies, inaccuracies, or issues arising from the AI-produced content.
 
 General rules
 By using Journo App you are subject to these Terms & Conditions and to any rules or policies applied by any App Store provider from whose site you download the App (“Provider”).
@@ -64,8 +66,11 @@ Any unauthorized use or violation of these Terms & Conditions immediately and au
 USER’S RESPOSIBILITIES
 
 You agree not to use the Products for illegal purposes (including, without limitation, unlawful, harassing, libelous, invasion of another’s privacy, abusive, threatening or obscene purposes) and you agree that you will comply with all laws, rules and regulations related to your use of the Services. You may not purchase, use, or access the Services for the purpose of building a competitive product or service or for any other competitive purposes.You may not misuse our Services by interfering with their normal operation, or attempting to access them using a method other than through the interfaces and instructions that we provide.
+
 LIMITATION OF LIABILITY
-TO THE EXTENT PERMITTED BY APPLICABLE LAW, Journo, ITS AFFILIATES, EMPLOYEES, AGENTS, SUPPLIERS, AND LICENSORS WILL NOT BE LIABLE FOR ANY INDIRECT, CONSEQUENTIAL, SPECIAL, INCIDENTAL, PUNITIVE, OR EXEMPLARY DAMAGES WHATSOEVER, OR LOSS OF USE, DATA, BUSINESS, REVENUES, OR PROFITS (IN EACH CASE WHETHER DIRECT OR INDIRECT), ARISING OUT OF OR IN CONNECTION WITH THE SERVICES AND THESE TERMS, AND WHETHER BASED ON CONTRACT, TORT, STRICT LIABILITY, OR ANY OTHER LEGAL THEORY, EVEN IF Journo  HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES AND EVEN IF A REMEDY FAILS OF ITS ESSENTIAL PURPOSE.
+
+TO THE FULLEST EXTENT PERMITTED BY APPLICABLE LAW, Journo, its affiliates, agents, and licensors SHALL NOT BE LIABLE for any indirect, consequential, special, incidental, punitive, or exemplary damages, loss of use, data, business, revenues, or profits. This limitation applies whether the alleged liability is based on contract, tort, negligence, strict liability, or any other basis, even if Journo has been advised of the possibility of such damage.
+
 To the extent permitted by applicable law, the aggregated liability of each of Journo, its affiliates, employees, agents, suppliers, and licensors arising out of or in connection with the Services and these Terms & Conditions will not exceed the lesser of: the amounts paid by you to Journo for use of the Services at issue during the 12 months prior to the event giving rise to the ability. 
 You use the Service at your own risk. The Service is provided “AS IS”, without any warranties, and Journo or your Provider do not warrant that the Service and availability thereof will be uninterrupted or error free. Journo or Provider do not assume any responsibility for errors or omissions in the information or software or other documents, which are referenced by or linked to. In no event shall Journo or relevant Provider be liable for any consequences of using links to third parties’ websites.
 Any Materials are intended for general information purposes only.  We are not liable or responsible for any consequences of  your having read or been told about such Materials as you assume full responsibility for your decisions and actions. In particular, to the fullest extent permitted by law, we make no representation or warranties about the accuracy, completeness, or suitability for any purpose of the Materials and information published as part of our Services.
