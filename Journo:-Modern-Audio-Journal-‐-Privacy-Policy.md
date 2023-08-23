@@ -211,4 +211,4 @@ We may update this privacy notice from time to time. The updated version will be
 
 11. HOW CAN YOU CONTACT US ABOUT THIS NOTICE?
 
-If you have questions or comments about this notice, you may email us at [help.journo@gmail.com](mailto:help.journo@gmail.com) or contact us by post at:
+If you have questions or comments about this notice, you may email us at [help.journo@gmail.com](mailto:help.journo@gmail.com).
